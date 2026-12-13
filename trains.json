@@ -1,0 +1,110 @@
+[
+ {
+  "de": "Schweighouse-sur-Moder",
+  "vers": "Strasbourg"
+ },
+ {
+  "de": "Schweighouse-sur-Moder",
+  "vers": "Saverne"
+ },
+ {
+  "de": "Schweighouse-sur-Moder",
+  "vers": "Wissembourg"
+ },
+ {
+  "de": "Haguenau",
+  "vers": "Strasbourg"
+ },
+ {
+  "de": "Haguenau",
+  "vers": "Saverne"
+ },
+ {
+  "de": "Haguenau",
+  "vers": "Wissembourg"
+ },
+ {
+  "de": "Strasbourg",
+  "vers": "Colmar"
+ },
+ {
+  "de": "Strasbourg",
+  "vers": "Sélestat"
+ },
+ {
+  "de": "Strasbourg",
+  "vers": "Molsheim"
+ },
+ {
+  "de": "Strasbourg",
+  "vers": "Saverne"
+ },
+ {
+  "de": "Strasbourg",
+  "vers": "Entzheim Aéroport"
+ },
+ {
+  "de": "Roeschwoog",
+  "vers": "Strasbourg"
+ },
+ {
+  "de": "Roeschwoog",
+  "vers": "Haguenau"
+ },
+ {
+  "de": "Roeschwoog",
+  "vers": "Wissembourg"
+ },
+ {
+  "de": "Obernai",
+  "vers": "Strasbourg"
+ },
+ {
+  "de": "Obernai",
+  "vers": "Sélestat"
+ },
+ {
+  "de": "Obernai",
+  "vers": "Colmar"
+ },
+ {
+  "de": "Obernai",
+  "vers": "Molsheim"
+ },
+ {
+  "de": "Fegersheim - Lipsheim",
+  "vers": "Strasbourg"
+ },
+ {
+  "de": "Fegersheim - Lipsheim",
+  "vers": "Sélestat"
+ },
+ {
+  "de": "Fegersheim - Lipsheim",
+  "vers": "Colmar"
+ },
+ {
+  "de": "Bourg-Bruche",
+  "vers": "Sélestat"
+ },
+ {
+  "de": "Bourg-Bruche",
+  "vers": "Strasbourg"
+ },
+ {
+  "de": "Bourg-Bruche",
+  "vers": "Colmar"
+ },
+ {
+  "de": "Dambach-la-Ville",
+  "vers": "Sélestat"
+ },
+ {
+  "de": "Dambach-la-Ville",
+  "vers": "Strasbourg"
+ },
+ {
+  "de": "Dambach-la-Ville",
+  "vers": "Colmar"
+ }
+]

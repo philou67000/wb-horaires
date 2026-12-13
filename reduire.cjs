@@ -22,8 +22,12 @@ async function lire(f, cb) {
   const JOURS = Array.from({ length: 90 }, (_, i) => new Date(Date.parse(maj + 'T12:00:00Z') + (i - 1) * 864e5).toISOString().slice(0, 10).replace(/-/g, ''));
   const serv = new Map();
   await lire('calendar_dates.txt', (v, h) => { const i = JOURS.indexOf(v[h.date]); if (i < 0 || v[h.exception_type] !== '1') return; const s = v[h.service_id]; if (!serv.has(s)) serv.set(s, []); serv.get(s).push(i); });
-  const routes = new Map();
-  await lire('routes.txt', (v, h) => routes.set(v[h.route_id], v[h.route_short_name] || v[h.route_long_name]));
+  const routes = new Map(), rail = new Set();
+  await lire('routes.txt', (v, h) => { routes.set(v[h.route_id], v[h.route_short_name] || v[h.route_long_name]); if (v[h.route_type] === '2') rail.add(v[h.route_id]); });
+  /* Trains directs : paires gare de depart / destination de trains.json. */
+  const paires = JSON.parse(fs.readFileSync('trains.json'));
+  const gares = new Set(paires.flatMap((x) => [x.de, x.vers]));
+  const courses = new Map();
   const trips = new Map();
   await lire('trips.txt', (v, h) => { const d = serv.get(v[h.service_id]); if (d) trips.set(v[h.trip_id], { r: v[h.route_id], d, v: v[h.trip_headsign] || '', max: 0, fin: '' }); });
   const noms = new Map();
@@ -35,6 +39,11 @@ async function lire(f, cb) {
     const s = +v[h.stop_sequence];
     if (s > t.max) { t.max = s; t.fin = v[h.stop_id]; }
     const id = v[h.stop_id];
+    if (rail.has(t.r) && gares.has(noms.get(id))) {
+      const hm2 = (x) => { const y = x.split(':'); return +y[0] * 60 + +y[1]; };
+      if (!courses.has(t)) courses.set(t, []);
+      courses.get(t).push({ n: noms.get(id), s, d: hm2(v[h.departure_time]), a: hm2(v[h.arrival_time]), monte: v[h.pickup_type] !== '1' });
+    }
     if (voulus.has(id) && v[h.pickup_type] !== '1') { const hm = v[h.departure_time].split(':'); if (!pass.has(id)) pass.set(id, []); pass.get(id).push({ t, s, m: +hm[0] * 60 + +hm[1] }); }
   });
   const arrets = {};
@@ -54,8 +63,23 @@ async function lire(f, cb) {
       .sort((x, y) => x.l.localeCompare(y.l, 'fr', { numeric: true }) || x.v.localeCompare(y.v));
     arrets[a.cle] = { n: a.n, ll: a.ll, p: P, lignes: L };
   }
+  const trains = {};
+  for (const { de, vers } of paires) {
+    const jours = JOURS.map(() => new Set()), durees = [];
+    for (const [t, liste] of courses) {
+      const x = liste.find((p) => p.n === de && p.monte), y = x && liste.find((p) => p.n === vers && p.s > x.s);
+      if (!y) continue;
+      durees.push(y.a - x.d);
+      for (const i of t.d) jours[i].add(x.d);
+    }
+    if (!durees.length) continue;
+    const P = [], vus = new Map();
+    const j = jours.map((s) => { const txt = [...s].sort((m, n) => m - n).join(','); if (!vus.has(txt)) { vus.set(txt, P.length); P.push(txt ? txt.split(',').map(Number) : []); } return vus.get(txt); });
+    durees.sort((m, n) => m - n);
+    trains[de + '|' + vers] = { m: durees[Math.floor(durees.length / 2)], p: P, j };
+  }
   /* Echec visible (mail de GitHub) plutot qu'un fichier appauvri. */
   if (vides > liste.length * 0.2) throw new Error(`${vides} arrets sur ${liste.length} sans depart : identifiants changes ?`);
-  fs.writeFileSync('horaires.json', JSON.stringify({ maj, jours: JOURS.map((j) => `${j.slice(0, 4)}-${j.slice(4, 6)}-${j.slice(6)}`), arrets }));
-  console.log(`${Object.keys(arrets).length} arrets, ${fs.statSync('horaires.json').size} octets`);
+  fs.writeFileSync('horaires.json', JSON.stringify({ maj, jours: JOURS.map((j) => `${j.slice(0, 4)}-${j.slice(4, 6)}-${j.slice(6)}`), arrets, trains }));
+  console.log(`${Object.keys(arrets).length} arrets, ${Object.keys(trains).length} trajets en train, ${fs.statSync('horaires.json').size} octets`);
 })().catch((e) => { console.error(e.message); process.exit(1); });

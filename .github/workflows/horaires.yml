@@ -4,7 +4,7 @@ on:
     - cron: '17 3 * * 1'   # chaque lundi matin, heure de Paris
   workflow_dispatch:
   push:
-    paths: [reduire.cjs, arrets.json, .github/workflows/horaires.yml]
+    paths: [reduire.cjs, arrets.json, trains.json, .github/workflows/horaires.yml]
 permissions:
   contents: write
 jobs:
