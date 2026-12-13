@@ -1,0 +1,24 @@
+name: Horaires
+on:
+  schedule:
+    - cron: '17 3 * * 1'   # chaque lundi vers 4 h ou 5 h (Paris)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  horaires:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Telecharger le fichier regional
+        run: curl -sS -f -L --retry 3 -o /tmp/gtfs.zip https://tsi.grandest2.cityway.fr/ftp/opendata/REGION_GRANDEST.gtfs.zip
+      - name: Reduire aux arrets utiles
+        run: node reduire.cjs /tmp/gtfs.zip
+      - name: Publier
+        run: |
+          git config user.name "horaires"
+          git config user.email "actions@users.noreply.github.com"
+          git add horaires.json
+          git diff --cached --quiet || git commit -m "Horaires du $(date -u +%F)"
+          git push

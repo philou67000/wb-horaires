@@ -1,0 +1,322 @@
+[
+ {
+  "cle": "Wintershouse Mairie|Haguenau:zenbus:StopPoint:SP:810720005:LOC,Haguenau:zenbus:StopPoint:SP:850280002:LOC",
+  "n": "Wintershouse Mairie",
+  "ll": "48.79333,7.70306",
+  "ids": [
+   "Haguenau:zenbus:StopPoint:SP:810720005:LOC",
+   "Haguenau:zenbus:StopPoint:SP:850280002:LOC"
+  ]
+ },
+ {
+  "cle": "Wintershouse Eglise|Haguenau:zenbus:StopPoint:SP:832170003:LOC,Haguenau:zenbus:StopPoint:SP:838630006:LOC",
+  "n": "Wintershouse Eglise",
+  "ll": "48.79222,7.69931",
+  "ids": [
+   "Haguenau:zenbus:StopPoint:SP:832170003:LOC",
+   "Haguenau:zenbus:StopPoint:SP:838630006:LOC"
+  ]
+ },
+ {
+  "cle": "Rue des Fourmis|Haguenau:zenbus:StopPoint:SP:673100023:LOC,Haguenau:zenbus:StopPoint:SP:859040029:LOC",
+  "n": "Rue des Fourmis",
+  "ll": "48.80745,7.79291",
+  "ids": [
+   "Haguenau:zenbus:StopPoint:SP:673100023:LOC",
+   "Haguenau:zenbus:StopPoint:SP:859040029:LOC"
+  ]
+ },
+ {
+  "cle": "Thurot|Haguenau:zenbus:StopPoint:SP:679310120:LOC,Haguenau:zenbus:StopPoint:SP:857030003:LOC",
+  "n": "Thurot",
+  "ll": "48.80974,7.78948",
+  "ids": [
+   "Haguenau:zenbus:StopPoint:SP:679310120:LOC",
+   "Haguenau:zenbus:StopPoint:SP:857030003:LOC"
+  ]
+ },
+ {
+  "cle": "Schluthfeld|CUS:SCHLU_01,CUS:SCHLU_02",
+  "n": "Schluthfeld",
+  "ll": "48.56843,7.75160",
+  "ids": [
+   "CUS:SCHLU_01",
+   "CUS:SCHLU_02"
+  ]
+ },
+ {
+  "cle": "Hôtel de Police|CUS:HOPOL_01,CUS:HOPOL_02",
+  "n": "Hôtel de Police",
+  "ll": "48.57452,7.74884",
+  "ids": [
+   "CUS:HOPOL_01",
+   "CUS:HOPOL_02"
+  ]
+ },
+ {
+  "cle": "Rue des Muguets|CG67:5833A,CG67:5833R",
+  "n": "Rue des Muguets",
+  "ll": "48.47282,7.44112",
+  "ids": [
+   "CG67:5833A",
+   "CG67:5833R"
+  ]
+ },
+ {
+  "cle": "Saint-Léonard|CG67:709A,CG67:709R",
+  "n": "Saint-Léonard",
+  "ll": "48.46922,7.43742",
+  "ids": [
+   "CG67:709A",
+   "CG67:709R"
+  ]
+ },
+ {
+  "cle": "Eschau Mairie|CUS:ESMAI_01,CUS:ESMAI_02",
+  "n": "Eschau Mairie",
+  "ll": "48.48399,7.71381",
+  "ids": [
+   "CUS:ESMAI_01",
+   "CUS:ESMAI_02"
+  ]
+ },
+ {
+  "cle": "Rathsamhausen|CUS:RATHS_01,CUS:RATHS_02",
+  "n": "Rathsamhausen",
+  "ll": "48.48117,7.71219",
+  "ids": [
+   "CUS:RATHS_01",
+   "CUS:RATHS_02"
+  ]
+ },
+ {
+  "cle": "Austerlitz|CUS:AULIZ_01,CUS:AULIZ_02",
+  "n": "Austerlitz",
+  "ll": "48.57799,7.75401",
+  "ids": [
+   "CUS:AULIZ_01",
+   "CUS:AULIZ_02"
+  ]
+ },
+ {
+  "cle": "Porte de l'Hôpital|CUS:PTHOP_01,CUS:PTHOP_03,CUS:PTHOP_04,CUS:PTHOP_09",
+  "n": "Porte de l'Hôpital",
+  "ll": "48.57803,7.75044",
+  "ids": [
+   "CUS:PTHOP_01",
+   "CUS:PTHOP_03",
+   "CUS:PTHOP_04",
+   "CUS:PTHOP_09"
+  ]
+ },
+ {
+  "cle": "Mulhouse|CUS:MULHO_01,CUS:MULHO_02",
+  "n": "Mulhouse",
+  "ll": "48.56838,7.75742",
+  "ids": [
+   "CUS:MULHO_01",
+   "CUS:MULHO_02"
+  ]
+ },
+ {
+  "cle": "Etoile Polygone|CUS:ETPOL_01,CUS:ETPOL_02,CUS:ETPOL_03,CUS:ETPOL_04",
+  "n": "Etoile Polygone",
+  "ll": "48.57147,7.75580",
+  "ids": [
+   "CUS:ETPOL_01",
+   "CUS:ETPOL_02",
+   "CUS:ETPOL_03",
+   "CUS:ETPOL_04"
+  ]
+ },
+ {
+  "cle": "Langstross/Grand Rue|CUS:LAGRR_01,CUS:LAGRR_02",
+  "n": "Langstross/Grand Rue",
+  "ll": "48.58164,7.74632",
+  "ids": [
+   "CUS:LAGRR_01",
+   "CUS:LAGRR_02"
+  ]
+ },
+ {
+  "cle": "Broglie|CUS:BROGL_01,CUS:BROGL_02",
+  "n": "Broglie",
+  "ll": "48.58464,7.74897",
+  "ids": [
+   "CUS:BROGL_01",
+   "CUS:BROGL_02"
+  ]
+ },
+ {
+  "cle": "Robertsau Lamproie|CUS:LAMPR_01,CUS:LAMPR_02",
+  "n": "Robertsau Lamproie",
+  "ll": "48.60197,7.79256",
+  "ids": [
+   "CUS:LAMPR_01",
+   "CUS:LAMPR_02"
+  ]
+ },
+ {
+  "cle": "Bois Fleuri|CUS:BOISF_01,CUS:BOISF_02",
+  "n": "Bois Fleuri",
+  "ll": "48.60328,7.79088",
+  "ids": [
+   "CUS:BOISF_01",
+   "CUS:BOISF_02"
+  ]
+ },
+ {
+  "cle": "Esplanade|CUS:ESPLA_01,CUS:ESPLA_02,CUS:ESPLA_03,CUS:ESPLA_04",
+  "n": "Esplanade",
+  "ll": "48.57852,7.76962",
+  "ids": [
+   "CUS:ESPLA_01",
+   "CUS:ESPLA_02",
+   "CUS:ESPLA_03",
+   "CUS:ESPLA_04"
+  ]
+ },
+ {
+  "cle": "Observatoire|CUS:OBSER_05,CUS:OBSER_06,CUS:OBSER_07,CUS:OBSER_08,CUS:OBSER_09,CUS:OBSER_11,CUS:OBSER_13",
+  "n": "Observatoire",
+  "ll": "48.58085,7.77057",
+  "ids": [
+   "CUS:OBSER_05",
+   "CUS:OBSER_06",
+   "CUS:OBSER_07",
+   "CUS:OBSER_08",
+   "CUS:OBSER_09",
+   "CUS:OBSER_11",
+   "CUS:OBSER_13"
+  ]
+ },
+ {
+  "cle": "Lazaret|CUS:LAZAR_01,CUS:LAZAR_02",
+  "n": "Lazaret",
+  "ll": "48.56360,7.76152",
+  "ids": [
+   "CUS:LAZAR_01",
+   "CUS:LAZAR_02"
+  ]
+ },
+ {
+  "cle": "Neudorf Marché|CUS:NEDMA_01,CUS:NEDMA_02",
+  "n": "Neudorf Marché",
+  "ll": "48.56622,7.75884",
+  "ids": [
+   "CUS:NEDMA_01",
+   "CUS:NEDMA_02"
+  ]
+ },
+ {
+  "cle": "Les Halles Pont de Paris|CUS:LHPPA_11,CUS:LHPPA_12",
+  "n": "Les Halles Pont de Paris",
+  "ll": "48.58609,7.74435",
+  "ids": [
+   "CUS:LHPPA_11",
+   "CUS:LHPPA_12"
+  ]
+ },
+ {
+  "cle": "Homme de Fer|CUS:HOFER_04,CUS:HOFER_05,CUS:HOFER_13,CUS:HOFER_14",
+  "n": "Homme de Fer",
+  "ll": "48.58432,7.74495",
+  "ids": [
+   "CUS:HOFER_04",
+   "CUS:HOFER_05",
+   "CUS:HOFER_13",
+   "CUS:HOFER_14"
+  ]
+ },
+ {
+  "cle": "Alt Winmärik-Vieux Marché aux Vins|CUS:ALWIN_01,CUS:ALWIN_02",
+  "n": "Alt Winmärik-Vieux Marché aux Vins",
+  "ll": "48.58344,7.74042",
+  "ids": [
+   "CUS:ALWIN_01",
+   "CUS:ALWIN_02"
+  ]
+ },
+ {
+  "cle": "Barr|CUS:BARRR_01,CUS:BARRR_02",
+  "n": "Barr",
+  "ll": "48.60173,7.74522",
+  "ids": [
+   "CUS:BARRR_01",
+   "CUS:BARRR_02"
+  ]
+ },
+ {
+  "cle": "CMCO|CUS:CMCOO_01,CUS:CMCOO_02",
+  "n": "CMCO",
+  "ll": "48.60091,7.74960",
+  "ids": [
+   "CUS:CMCOO_01",
+   "CUS:CMCOO_02"
+  ]
+ },
+ {
+  "cle": "Pont Saint-Nicolas|CUS:POSAN_01,CUS:POSAN_02,CUS:STNIC_03",
+  "n": "Pont Saint-Nicolas",
+  "ll": "48.57837,7.74798",
+  "ids": [
+   "CUS:POSAN_01",
+   "CUS:POSAN_02",
+   "CUS:STNIC_03"
+  ]
+ },
+ {
+  "cle": "Futura Glaciere|CUS:FUGLA_01,CUS:FUGLA_02",
+  "n": "Futura Glaciere",
+  "ll": "48.60493,7.75923",
+  "ids": [
+   "CUS:FUGLA_01",
+   "CUS:FUGLA_02"
+  ]
+ },
+ {
+  "cle": "Square du Château|CUS:SQCHA_01,CUS:SQCHA_02",
+  "n": "Square du Château",
+  "ll": "48.60366,7.75031",
+  "ids": [
+   "CUS:SQCHA_01",
+   "CUS:SQCHA_02"
+  ]
+ },
+ {
+  "cle": "Orangerie|CUS:ORANG_01,CUS:ORANG_02",
+  "n": "Orangerie",
+  "ll": "48.59213,7.76963",
+  "ids": [
+   "CUS:ORANG_01",
+   "CUS:ORANG_02"
+  ]
+ },
+ {
+  "cle": "Conseil de l'Europe|CUS:COEUR_01,CUS:COEUR_02",
+  "n": "Conseil de l'Europe",
+  "ll": "48.59392,7.77185",
+  "ids": [
+   "CUS:COEUR_01",
+   "CUS:COEUR_02"
+  ]
+ },
+ {
+  "cle": "Rodin|CUS:RODIN_01,CUS:RODIN_02",
+  "n": "Rodin",
+  "ll": "48.61316,7.68877",
+  "ids": [
+   "CUS:RODIN_01",
+   "CUS:RODIN_02"
+  ]
+ },
+ {
+  "cle": "Mittelhausbergen Eglise|CUS:MIEGL_01,CUS:MIEGL_02",
+  "n": "Mittelhausbergen Eglise",
+  "ll": "48.61431,7.69399",
+  "ids": [
+   "CUS:MIEGL_01",
+   "CUS:MIEGL_02"
+  ]
+ }
+]
